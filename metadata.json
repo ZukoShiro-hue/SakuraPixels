@@ -1,0 +1,6 @@
+{
+  "name": "Sakura & Pixels - Clube Otaku Anos 2000",
+  "description": "Portal interativo estilo Web 1.0/2.0 e phpBB dedicado à cultura otaku brasileira dos anos 2000, com carteirinha de membro, mural de recados, enquete, rádio MIDI e recomendador de clássicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
